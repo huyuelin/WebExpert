@@ -6,6 +6,8 @@
 
 Published at ICASSP 2026. [Paper on arXiv](https://arxiv.org/abs/2604.06177) · [Official conference record](https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=3634&bare=1) · [Code](https://github.com/huyuelin/WebExpert).
 
+Research profile: [Yuelin Hu (胡玥麟)](https://scholar.google.com/citations?user=Kd57ldIAAAAJ) · [GitHub](https://github.com/huyuelin).
+
 ---
 
 <p align="center">
@@ -208,3 +210,4 @@ This work uses BERTopic, HDBSCAN, UMAP, and Sentence Transformers for topic mode
 </p>
 
 Click the image above or access the full poster at [`assets/poster.pdf`](assets/poster.pdf).
+
