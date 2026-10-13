@@ -1,10 +1,10 @@
 # WebExpert: Domain-Aware Web Agents with Critic-Guided Expert Experience for High-Precision Search
 
-**Yuelin Hu**<sup>1</sup>, **Zhengxue Cheng**<sup>1</sup>, **Ronghua Wu**<sup>2</sup>, **Qunshan Gu**<sup>2</sup>, **Hongwei Hu**<sup>2</sup>, **Qiao Liang**<sup>3</sup>, **Wei Liu**<sup>4</sup>, **Li Song**<sup>1</sup>
+**Yuelin Hu**<sup>1</sup>, **Zhengxue Cheng**<sup>1</sup>, **Ronghua Wu**<sup>2</sup>, **Qunshan Gu**<sup>2</sup>, **Hongwei Hu**<sup>2</sup>, **Wei Liu**<sup>3</sup>, **Qiao Liang**<sup>4</sup>, **Li Song**<sup>1</sup>
 
-<sup>1</sup> Shanghai Jiao Tong University &nbsp;&nbsp; <sup>2</sup> Ant Group &nbsp;&nbsp; <sup>3</sup> Shanghai Tongji University &nbsp;&nbsp; <sup>4</sup> Shanghai Maritime University
+<sup>1</sup> Shanghai Jiao Tong University &nbsp;&nbsp; <sup>2</sup> Ant Group &nbsp;&nbsp; <sup>3</sup> Shanghai Maritime University &nbsp;&nbsp; <sup>4</sup> Shanghai Tongji University
 
-Published at ICASSP 2026. Code available at [https://github.com/huyuelin/WebExpert](https://github.com/huyuelin/WebExpert).
+Published at ICASSP 2026. [Paper on arXiv](https://arxiv.org/abs/2604.06177) · [Official conference record](https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=3634&bare=1) · [Code](https://github.com/huyuelin/WebExpert).
 
 ---
 
@@ -189,7 +189,7 @@ Training uses approximately 12k preference-aligned pairs curated from expert rul
 ```bibtex
 @inproceedings{hu2026webexpert,
   title     = {WebExpert: Domain-Aware Web Agents with Critic-Guided Expert Experience for High-Precision Search},
-  author    = {Hu, Yuelin and Cheng, Zhengxue and Wu, Ronghua and Gu, Qunshan and Hu, Hongwei and Liang, Qiao and Liu, Wei and Song, Li},
+  author    = {Hu, Yuelin and Cheng, Zhengxue and Wu, Ronghua and Gu, Qunshan and Hu, Hongwei and Liu, Wei and Liang, Qiao and Song, Li},
   booktitle = {Proceedings of the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
   year      = {2026}
 }
